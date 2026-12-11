@@ -10,7 +10,7 @@ Object.assign(D.ui, {
 });
 
 const T = {
-  deploy: { short: 'Déploiements clients dans 3 pays', title: 'Déployer l’IA chez des industriels en France, en Espagne et aux États-Unis', meta: 'Yoshu · Cheffe de projet · 2026',
+  deploy: { short: 'Déploiements clients dans 3 pays', title: 'Déployer l’IA dans des usines de cosmétiques en France, en Espagne et aux États-Unis', meta: 'Yoshu · Cheffe de projet · 2026',
     did: ['J’ai mené les déploiements de A à Z entre les dirigeants clients et notre équipe tech', 'Parmi nos clients : un leader mondial du parfum et de la beauté, déployé site par site', 'J’ai géré les contrats de la rédaction jusqu’au paiement'],
     result: 'J’ai rédigé le plan de projet pour les États-Unis. Il permettait d’étendre le déploiement à l’Angleterre.' },
   trackers: { short: 'Suivi de l’usage et du cycle de vie clients', title: 'Suivre l’usage et le cycle de vie des clients', meta: 'Yoshu · 2025-2026',
@@ -47,6 +47,9 @@ const T = {
   brandstorm: { short: 'L’Oréal Brandstorm', title: 'L’Oréal Brandstorm : Folix', meta: 'Équipe Menova · 2025',
     did: ['Pitch d’un concept durable de repousse des cheveux pour hommes', 'J’ai estimé la taille du marché et construit les projections de coûts, de prix et de marges', 'J’ai construit la stratégie marketing et le KPI de taux de réachat'],
     caps: ['L’équipe Menova à L’Oréal Brandstorm 2025', 'Taille du marché, coûts produit et marges', 'Croquis du produit et du packaging', 'Le concept Folix', 'Durabilité, inclusion et personnalisation par l’IA'] },
+  lvmh: { short: 'Certificat Inside LVMH', title: 'Certificat Inside LVMH', meta: 'LVMH · décembre 2026',
+    did: ['J’ai obtenu le certificat Inside LVMH : l’écosystème LVMH, les fondamentaux de l’industrie du luxe et ses grands enjeux', 'Spécialisations : Création & Branding, Opérations & Supply Chain'],
+    caps: ['Certificat Inside LVMH, décembre 2026'] },
   luxury: { short: 'Vente d’abonnements haut de gamme', title: 'Vente d’abonnements haut de gamme', meta: 'LifeTime, Chicago · 2022',
     did: ['J’ai vendu des abonnements premium dans un club de sport de luxe', 'J’ai géré le pipeline dans le CRM', 'J’ai atteint mes objectifs quotidiens, hebdomadaires et mensuels'] },
   research: { short: 'Équipe de recherche de 12+ personnes', title: 'Diriger une équipe de recherche transatlantique', meta: 'UIC avec l’EPSS et l’IAE Gustave Eiffel (UPEC), Paris · 2021-2022',
@@ -66,7 +69,7 @@ const T = {
     did: ['Membre étudiante de l’ISPE, l’association professionnelle internationale de l’ingénierie et de la production pharmaceutiques'] }
 };
 
-const status = { 'Unpublished draft': 'Brouillon non publié', 'Scheduled': 'Programmé', 'Published · Mar 2026': 'Publié · mars 2026', 'Published · Feb 2026': 'Publié · févr. 2026' };
+const status = { 'Draft': 'Brouillon', 'Published · Mar 2026': 'Publié · mars 2026', 'Published · Feb 2026': 'Publié · févr. 2026' };
 
 Object.entries(T).forEach(([id, t]) => {
   const it = D.items[id]; if (!it) return;
@@ -81,10 +84,10 @@ D.roles.forEach(r => { r.title = rt[r.id] || r.title; });
 const st = { saas: 'Tech et SaaS', luxury: 'Luxe et beauté', sports: 'Sport', pharma: 'Pharma et santé', green: 'Durabilité' };
 D.sectors.forEach(s => { s.title = st[s.id] || s.title; });
 
-const hl = ['de portée LinkedIn en 6 mois', 'événements organisés', 'personnes dans l’équipe bilingue que j’ai dirigée', 'certifications sécurité obtenues (ISO et SOC 2)'];
+const hl = ['de portée LinkedIn en 6 mois', 'événements organisés', 'personnes dans l’équipe bilingue que j’ai dirigée', 'certifications d’entreprise obtenues (ISO et SOC 2)'];
 D.highlights.forEach((h, i) => { h[0] = h[0].replace(/^(\d+)x$/, '×$1'); h[1] = hl[i] || h[1]; });
 
-const tl = [['Aide-soignante (CNA)', 'Morris, Illinois'], ['Coordinatrice événements et partenariats', 'UIC, Chicago'], ['Licence en sciences biologiques', 'UIC, Chicago'], ['Vente d’abonnements', 'LifeTime, Chicago'], ['Assistante de langue anglaise', 'TAPIF, Rouen'], ['MSc International Management & Business', 'Audencia, Nantes · Major de promotion'], ['Stagiaire Chief of Staff', 'Yoshu, Paris'], ['Cheffe de projet', 'Yoshu, Paris']];
+const tl = [['Aide-soignante (CNA)', 'Morris, Illinois'], ['Coordinatrice événements et partenariats', 'UIC, Chicago'], ['Licence en sciences biologiques', 'UIC, Chicago'], ['Vente d’abonnements', 'LifeTime, Chicago'], ['Assistante de langue anglaise', 'TAPIF, Rouen'], ['MSc International Management & Business', 'Audencia, Nantes · Major de promotion'], ['Cheffe de projet', 'Yoshu, Paris · Promue après mon stage de Chief of Staff'], ['Certificat Inside LVMH', 'LVMH · Création & Branding, Opérations & Supply Chain']];
 D.timeline.forEach((r, i) => { if (tl[i]) { r[0] = tl[i][0]; r[1] = tl[i][1]; } });
 
 const tk = ['Gestion de projet', 'Gestion des parties prenantes', 'Logistique événementielle', 'Tableaux de bord KPI', 'Coordination des fournisseurs', 'Reporting financier'];

@@ -1,7 +1,7 @@
 /* Portfolio C content. Short on purpose: one line, a few bullets, proof. */
 window.CM = (() => {
 const items = {
-  deploy: { short: 'Client deployments in 3 countries', title: 'Deploying AI for manufacturers in France, Spain and the US', meta: 'Yoshu · Project Manager · 2026',
+  deploy: { short: 'Client deployments in 3 countries', title: 'Deploying AI in cosmetics manufacturing facilities in France, Spain and the US', meta: 'Yoshu · Project Manager · 2026',
     did: ['Led deployments end to end between C-suite clients and our tech team', 'Clients included a global fragrance and beauty leader, rolled out site by site', 'Owned contracts from drafting to payment'],
     result: 'I drafted the US project plan, built so the rollout could extend to England.' },
   trackers: { short: 'Client usage & lifecycle trackers', title: 'Client usage and lifecycle trackers', meta: 'Yoshu · 2025 to 2026',
@@ -35,12 +35,12 @@ const items = {
       ['The MTTR Killer: How Yoshu Turns Hours of Troubleshooting into Seconds', 'Industrial operations don\'t need more documentation. They need instant access to validated, contextual operational knowledge.', 'Published · Mar 2026', 'https://www.yoshu.ai/blog/the-mttr-killer-how-yoshu-turn-hours-of-troubleshooting-into-seconds'],
       ['The Silver Tsunami: Using AI to Document and Scale Tribal Knowledge', 'Your factory\'s most valuable asset isn\'t the machinery, it\'s the decades of "unwritten" expertise stored in the heads of your senior technicians.', 'Published · Feb 2026', 'https://www.yoshu.ai/blog/the-silver-tsunami-using-ai-to-document-and-scale-tribal-knowledge-across-your-workforce'],
       ['Beyond the Hype: Why Standard RAG Is Too Unpredictable for Critical Industrial Procedures', 'In industrial environments, "close enough" isn\'t safe. It\'s a liability.', 'Published · Feb 2026', 'https://www.yoshu.ai/blog/beyond-the-hype-why-standard-rag-is-too-unpredictable-for-critical-industrial-procedures'],
-      ['The AI Tipping Point in Pharma: Why Waiting Is No Longer an Option', 'The question for most organizations is no longer whether AI has value.', 'Unpublished draft', 'img/articles/b7|5'],
-      ['Shadow AI on the Factory Floor: Why Banning ChatGPT Won\'t Work', 'Shadow AI is not, in the end, a technology problem.', 'Unpublished draft', 'img/articles/b9|5'],
-      ['Why One-Size-Fits-All AI Is Losing on the Factory Floor', 'The first phase of enterprise AI rewarded horizontal reach. The next phase is rewarding depth.', 'Unpublished draft', 'img/articles/b8|5'],
-      ['Solving the Skill Gap: How Work Instructions Reduce Training Time by 50%', 'Skills gaps aren\'t just an HR headache. They are a strategic risk.', 'Scheduled', 'img/articles/b4|3'],
-      ['The Factory Director\'s Guide: From Kick-off to Global Rollout in Under 24 Weeks', 'Scaling dies when decisions slow down.', 'Unpublished draft', 'img/articles/b5|6'],
-      ['Building AI for the Long Term: Why Sustainability Can\'t Be an Afterthought', 'Business and sustainability are no longer separate conversations.', 'Unpublished draft', 'img/articles/b6|4']
+      ['The AI Tipping Point in Pharma: Why Waiting Is No Longer an Option', 'The question for most organizations is no longer whether AI has value.', 'Draft', 'img/articles/b7|5'],
+      ['Shadow AI on the Factory Floor: Why Banning ChatGPT Won\'t Work', 'Shadow AI is not, in the end, a technology problem.', 'Draft', 'img/articles/b9|5'],
+      ['Why One-Size-Fits-All AI Is Losing on the Factory Floor', 'The first phase of enterprise AI rewarded horizontal reach. The next phase is rewarding depth.', 'Draft', 'img/articles/b8|5'],
+      ['Solving the Skill Gap: How Work Instructions Reduce Training Time by 50%', 'Skills gaps aren\'t just an HR headache. They are a strategic risk.', 'Draft', 'img/articles/b4|3'],
+      ['The Factory Director\'s Guide: From Kick-off to Global Rollout in Under 24 Weeks', 'Scaling dies when decisions slow down.', 'Draft', 'img/articles/b5|6'],
+      ['Building AI for the Long Term: Why Sustainability Can\'t Be an Afterthought', 'Business and sustainability are no longer separate conversations.', 'Draft', 'img/articles/b6|4']
     ] },
   newsletter: { short: 'Investor newsletter', title: 'The monthly investor newsletter', meta: 'Yoshu · 2025 to 2026',
     did: ['Wrote and sent it every month', 'Prepared the key figures from our Excel data'], mock: 'newsletter' },
@@ -49,6 +49,9 @@ const items = {
     flip: ['img/site-old.jpg', 'img/site-new.jpg'], imgs: [['img/roi.jpg', 'The ROI calculator']] },
   brandstorm: { short: 'L\'Oréal Brandstorm', title: 'L\'Oréal Brandstorm: Folix', meta: 'Team Menova · 2025',
     did: ['Pitched a sustainable men\'s hair regrowth concept', 'Sized the market and built cost, pricing and margin projections', 'Built the marketing strategy and repurchase-rate KPI'], imgs: [['img/brandstorm-team.jpg', 'Team Menova at L\'Oréal Brandstorm 2025'], ['img/folix-market.jpg', 'Market sizing, product costs and margins'], ['img/brandstorm-sketch.jpg', 'Product and packaging concept sketches'], ['img/folix.jpg', 'The Folix concept'], ['img/folix-2.jpg', 'Sustainability, inclusivity and AI personalization']] },
+  lvmh: { short: 'Inside LVMH Certificate', title: 'Inside LVMH Certificate', meta: 'LVMH · December 2026',
+    did: ['Completed the Inside LVMH Certificate: the LVMH ecosystem, the fundamentals of the luxury industry and its key challenges', 'Specialized in Creation & Branding and in Operations & Supply Chain'],
+    imgs: [['img/lvmh-certificate.jpg', 'Inside LVMH Certificate, December 2026']] },
   luxury: { short: 'Luxury membership sales', title: 'Luxury membership sales', meta: 'LifeTime, Chicago · 2022',
     did: ['Sold premium memberships at a luxury athletic club', 'Managed the pipeline in CRM', 'Hit daily, weekly and monthly targets'] },
   research: { short: '12+ person research team', title: 'Leading a transatlantic research team', meta: 'UIC with EPSS & IAE Gustave Eiffel (UPEC), Paris · 2021 to 2022',
@@ -71,18 +74,18 @@ const items = {
 const roles = [
   { id: 'pm', title: 'Project Manager', items: ['deploy', 'trackers', 'iso', 'research', 'finance'] },
   { id: 'events', title: 'Event & Partnerships Manager', items: ['expo', 'campus', 'liaison'] },
-  { id: 'marketing', title: 'Marketing Manager', items: ['linkedin', 'blogs', 'newsletter', 'rebrand', 'brandstorm'] }
+  { id: 'marketing', title: 'Marketing Manager', items: ['linkedin', 'lvmh', 'blogs', 'newsletter', 'rebrand', 'brandstorm'] }
 ];
 
 const sectors = [
   { id: 'saas', title: 'Tech & SaaS', items: ['deploy', 'linkedin', 'blogs', 'iso'] },
-  { id: 'luxury', title: 'Luxury & beauty', items: ['deploy', 'luxury', 'brandstorm'] },
+  { id: 'luxury', title: 'Luxury & beauty', items: ['lvmh', 'luxury', 'deploy', 'brandstorm'] },
   { id: 'sports', title: 'Sports', items: ['campus', 'luxury'] },
   { id: 'pharma', title: 'Pharma & health', items: ['blogs', 'cna', 'ispe'] },
   { id: 'green', title: 'Sustainability', items: ['thesis', 'blogs', 'brandstorm'] }
 ];
 
-const highlights = [['9x', 'LinkedIn reach in 6 months', 'linkedin'], ['33+', 'events delivered', 'campus'], ['12+', 'person bilingual team led', 'research'], ['2', 'security certifications earned (ISO & SOC 2)', 'iso']];
+const highlights = [['9x', 'LinkedIn reach in 6 months', 'linkedin'], ['33+', 'events delivered', 'campus'], ['12+', 'person bilingual team led', 'research'], ['2', 'company-wide certifications earned (ISO & SOC 2)', 'iso']];
 
 /* [label, place, start year, end year, kind] kind: w work, s study */
 const timeline = [
@@ -92,8 +95,8 @@ const timeline = [
   ['Membership Sales', 'LifeTime, Chicago', 2022, 2022, 'w'],
   ['English Teaching Assistant', 'TAPIF, Rouen', 2022, 2024, 'w'],
   ['MSc International Management & Business', 'Audencia, Nantes · Valedictorian', 2024, 2025, 's'],
-  ['Chief of Staff Intern', 'Yoshu, Paris', 2025, 2025, 'w'],
-  ['Project Manager', 'Yoshu, Paris', 2026, 2026, 'w']
+  ['Project Manager', 'Yoshu, Paris · Promoted from Chief of Staff Intern', 2025, 2026, 'w'],
+  ['Inside LVMH Certificate', 'LVMH · Creation & Branding, Operations & Supply Chain', 2026, 2026, 's']
 ];
 
 const tools = [['Excel', 'excel'], ['PowerPoint', 'powerpoint'], ['Notion', 'notion'], ['Twenty CRM', 'twenty'], ['Canva', 'canva'], ['Claude', 'claude'], ['Pennylane', ''], ['JSON', '{ }']];
